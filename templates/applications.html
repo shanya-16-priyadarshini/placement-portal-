@@ -1,0 +1,7 @@
+<h2>Applications</h2>
+
+{% for row in data %}
+<p>Student: {{ row[0] }} applied for {{ row[1] }}</p>
+{% endfor %}
+
+<a href="/company_dashboard">Back</a>

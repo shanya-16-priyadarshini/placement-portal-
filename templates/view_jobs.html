@@ -1,0 +1,16 @@
+<h2>All Jobs</h2>
+
+<form method="GET">
+    <input type="text" name="search" placeholder="Search Job">
+    <button type="submit">Search</button>
+</form>
+
+<hr>
+
+{% for job in jobs %}
+    <div>
+        <h3>{{ job[1] }}</h3>
+        <p>{{ job[2] }}</p>
+        <hr>
+    </div>
+{% endfor %}
